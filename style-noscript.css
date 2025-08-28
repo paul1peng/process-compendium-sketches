@@ -1,0 +1,15 @@
+html {
+  overflow: initial;
+}
+.description {
+  border: initial;
+  clip: initial;
+  clip-path: initial;
+  height: initial;
+  margin: initial;
+  overflow: initial;
+  padding: 1rem;
+  position: initial;
+  width: initial;
+  word-wrap: initial;
+}

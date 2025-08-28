@@ -1,0 +1,38 @@
+html {
+  background-color: #ccc;
+  overflow: hidden;
+}
+body {
+  margin: 0;
+}
+h1 {
+  font-weight: normal;
+  font-size: 1em;
+  margin: 1em 0;
+}
+p {
+  font-size: 1em;
+  line-height: 1.35;
+  margin: 1em 0;
+  max-width: 30em;
+}
+a {
+  color: #88f;
+  text-decoration: none;
+  padding-bottom: 2px;
+  border-bottom-style: solid;
+  border-bottom-width: 1px;
+}
+.description {
+  /* from WordPress's screen-reader text */
+  border: 0;
+  clip: rect(1px, 1px, 1px, 1px);
+  clip-path: inset(50%);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  width: 1px;
+  word-wrap: normal !important;
+}
